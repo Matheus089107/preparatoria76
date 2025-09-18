@@ -1,21 +1,21 @@
 package org.example.model;
 
 public class OrdemPeca {
-    private OrdensManutencao id_ordem;
+    private OrdemManutencao id_ordem;
     private Peca id_peca;
     private double quantidade;
 
-    public OrdemPeca(OrdensManutencao id, Peca idPeca, double quantidade){
+    public OrdemPeca(OrdemManutencao id, Peca idPeca, double quantidade){
         this.id_ordem = id;
         this.id_peca = idPeca;
         this.quantidade = quantidade;
     }
 
-    public OrdensManutencao getId_ordem() {
+    public OrdemManutencao getId_ordem() {
         return id_ordem;
     }
 
-    public void setId_ordem(OrdensManutencao id_ordem) {
+    public void setId_ordem(OrdemManutencao id_ordem) {
         this.id_ordem = id_ordem;
     }
 

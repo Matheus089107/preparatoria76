@@ -2,22 +2,25 @@ package org.example.model;
 
 import java.time.LocalDate;
 
-public class OrdensManutencao {
+public class OrdemManutencao {
     private int id;
-    private Maquina id_maquina;
-    private Tecnico id_tecnico;
+    private int id_maquina;
+    private int id_tecnico;
     private LocalDate dataSolicitacao;
+    private String status;
 
-    public OrdensManutencao(int id, Maquina maquina, Tecnico tecnico, LocalDate data){
+    public OrdemManutencao(int id, int maquina, int tecnico, LocalDate data, String status){
         this.id = id;
         this.id_maquina = maquina;
         this.id_tecnico = tecnico;
         this.dataSolicitacao = data;
+        this.status = status;
     }
-    public OrdensManutencao(Maquina maquina, Tecnico tecnico, LocalDate data){
+    public OrdemManutencao(int maquina, int tecnico, LocalDate data, String status){
         this.id_maquina = maquina;
         this.id_tecnico = tecnico;
         this.dataSolicitacao = data;
+        this.status = status;
     }
 
     public int getId() {
@@ -28,19 +31,27 @@ public class OrdensManutencao {
         this.id = id;
     }
 
-    public Maquina getId_maquina() {
+    public int getId_maquina() {
         return id_maquina;
     }
 
-    public void setId_maquina(Maquina id_maquina) {
+    public void setId_maquina(int id_maquina) {
         this.id_maquina = id_maquina;
     }
 
-    public Tecnico getId_tecnico() {
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public int getId_tecnico() {
         return id_tecnico;
     }
 
-    public void setId_tecnico(Tecnico id_tecnico) {
+    public void setId_tecnico(int id_tecnico) {
         this.id_tecnico = id_tecnico;
     }
 
